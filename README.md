@@ -257,3 +257,7 @@ the architecture reference.
 - **Merges to master**: a new semver patch tag is created and a Docker image is built and
   pushed to GHCR as both `x.y.z` and `latest`
 - **Dependabot**: weekly updates for Python packages, GitHub Actions, and the base Docker image
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
